@@ -10,7 +10,7 @@ a fully typed client for trakt's api
 ```sh
 
 # CARGO COMMANDS
-# cargo run
+cargo run
 cargo check
 # cargo test
 cargo clean
