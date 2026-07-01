@@ -5,6 +5,7 @@ a fully typed client for trakt's api
 ---
 
 agents
+- see [IDEA.md](./IDEA.md) for the project vision
 - see [STANDARDS.md](./STANDARDS.md) for coding standards
 - see [WORKFLOW.md](./WORKFLOW.md) for the dev workflow
 
