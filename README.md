@@ -12,7 +12,7 @@ a fully typed client for trakt's api
 # CARGO COMMANDS
 # cargo run
 cargo check
-cargo test
+# cargo test
 cargo clean
 # cargo check --target wasm32-unknown-unknown
 cargo fmt
