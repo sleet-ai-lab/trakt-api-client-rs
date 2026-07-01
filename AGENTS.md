@@ -1,5 +1,16 @@
 # Agents Context
 
+a fully typed client for trakt's api
+
+---
+
+agents
+- see [STANDARDS.md](./STANDARDS.md) for coding standards
+- see [WORKFLOW.md](./WORKFLOW.md) for the dev workflow
+
+
+---
+
 ## Trakt API Reference
 
 - **Docs**: https://docs.trakt.tv/docs/getting-started
@@ -19,3 +30,7 @@
 - **Filters**: `?years=2020-2024&genres=action,drama&countries=us` on list endpoints
 - **Note on Limited Access**: Some endpoints are tagged 🫣 Limited Access or 🔥 VIP Only
 - **Standard media objects**: movie, show, season, episode, person, list — each with `ids` block (trakt, slug, imdb, tmdb, tvdb)
+
+==================
+<br/>
+copyright 2026 by sleet.near
