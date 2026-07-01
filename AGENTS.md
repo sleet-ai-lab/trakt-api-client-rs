@@ -5,10 +5,9 @@
 - **Docs**: https://docs.trakt.tv/docs/getting-started
 - **API Spec**: https://github.com/trakt/trakt-api
 - **Reference**: https://docs.trakt.tv/reference
+- **LLMs Index**: https://docs.trakt.tv/reference/llms.txt
 
 ## Key API Details
-
-- **LLMs Index**: https://docs.trakt.tv/reference/llms.txt
 
 - **Base URL**: `https://api.trakt.tv`
 - **Auth**: OAuth 2.0 (auth code or device flow); `access_token` valid 7 days, `refresh_token` to renew
